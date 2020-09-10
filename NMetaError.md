@@ -45,17 +45,17 @@ case platformUnsupported
 ### `identifier`
 
 ``` swift
-var identifier: String
+var identifier:​ String
 ```
 
 ### `reason`
 
 ``` swift
-var reason: String
+var reason:​ String
 ```
 
 ### `status`
 
 ``` swift
-var status: HTTPResponseStatus
+var status:​ HTTPResponseStatus
 ```

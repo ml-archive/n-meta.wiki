@@ -1,7 +1,7 @@
 # Application.Key
 
 ``` swift
-private struct Key: StorageKey
+private struct Key:​ StorageKey
 ```
 
 ## Inheritance

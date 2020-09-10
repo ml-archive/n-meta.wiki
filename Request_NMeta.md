@@ -6,10 +6,10 @@ struct NMeta
 
 ## Initializers
 
-### `init(request:)`
+### `init(request:​)`
 
 ``` swift
-init(request: Request) throws
+init(request:​ Request) throws
 ```
 
 ## Properties
@@ -17,29 +17,29 @@ init(request: Request) throws
 ### `platform`
 
 ``` swift
-let platform: String
+let platform:​ String
 ```
 
 ### `environment`
 
 ``` swift
-let environment: String
+let environment:​ String
 ```
 
 ### `version`
 
 ``` swift
-let version: Version
+let version:​ Version
 ```
 
 ### `deviceOS`
 
 ``` swift
-let deviceOS: String
+let deviceOS:​ String
 ```
 
 ### `device`
 
 ``` swift
-let device: String
+let device:​ String
 ```

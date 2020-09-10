@@ -1,7 +1,7 @@
 # NMetaMiddleware
 
 ``` swift
-public final class NMetaMiddleware: Middleware
+public final class NMetaMiddleware:​ Middleware
 ```
 
 ## Inheritance
@@ -18,10 +18,10 @@ public init()
 
 ## Methods
 
-### `respond(to:chainingTo:)`
+### `respond(to:​chainingTo:​)`
 
-See `Middleware.respond(to:)`
+See `Middleware.respond(to:​)`
 
 ``` swift
-public func respond(to request: Request, chainingTo next: Responder) -> EventLoopFuture<Response>
+public func respond(to request:​ Request, chainingTo next:​ Responder) -> EventLoopFuture<Response>
 ```

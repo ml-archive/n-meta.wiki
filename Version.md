@@ -6,10 +6,10 @@ public struct Version
 
 ## Initializers
 
-### `init(string:)`
+### `init(string:​)`
 
 ``` swift
-public init(string: String) throws
+public init(string:​ String) throws
 ```
 
 ## Properties
@@ -17,23 +17,23 @@ public init(string: String) throws
 ### `major`
 
 ``` swift
-let major: Int
+let major:​ Int
 ```
 
 ### `minor`
 
 ``` swift
-let minor: Int
+let minor:​ Int
 ```
 
 ### `patch`
 
 ``` swift
-let patch: Int
+let patch:​ Int
 ```
 
 ### `string`
 
 ``` swift
-var string: String
+var string:​ String
 ```
